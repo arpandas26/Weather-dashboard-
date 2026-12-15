@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <header>
+        <h2>☁ Weatherly</h2>
+        <p>Weather Dashboard</p>
+    </header>
+
+    <div class="search">
+        <input type="text" id="cityInput" placeholder="Search city...">
+        <button onclick="searchCity()">Search</button>
+    </div>
+
+    <section class="weather-card">
+        <div class="location">
+            <h2 id="city">Loading...</h2>
+            <p id="date">Today</p>
+        </div>
+
+        <div class="weather-main">
+            <div>
+                <span id="icon">🌤️</span>
+            </div>
+            <div>
+                <h1 id="temperature">--°C</h1>
+                <p id="description">Loading weather...</p>
+            </div>
+        </div>
+
+        <div class="details">
+            <div class="detail">
+                <span>💧</span>
+                <p>Humidity</p>
+                <h3 id="humidity">--%</h3>
+            </div>
+
+            <div class="detail">
+                <span>💨</span>
+                <p>Wind Speed</p>
+                <h3 id="wind">-- km/h</h3>
+            </div>
+
+            <div class="detail">
+                <span>🌡️</span>
+                <p>Feels Like</p>
+                <h3 id="feels">--°C</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="forecast">
+        <h2>5-Day Forecast</h2>
+        <div id="forecast" class="forecast-list"></div>
+    </section>
+
+    <footer>
+        Made with ❤️ using HTML, CSS & JavaScript
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
